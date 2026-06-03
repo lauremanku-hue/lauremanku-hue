@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Salut, moi c'est Laure !
+**Étudiante en 2ème année Informatique à l'Université de Yaoundé 1** 🎓
+Passionnée par le développement et les nouvelles technologies, je recherche un stage d'apprentissage en développement Web à Yaoundé.
 
-<!--
-**lauremanku-hue/lauremanku-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🛠️ Compétences
+* **Web :** HTML5 (Maîtrise), CSS3 (Bases), JavaScript (Bases/ en cours d'apprentissage)
+* **Programmation :** Python (Bases / en cours d'apprentissage / Projets académiques)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📁 Mes Projets
+* **[https://github.com/lauremanku-hue/INF222_Taf1_Blog_API]** : [ce TP dans le cadre scolaire a consistait en la creation d'une API de blog avec python (FastAPI) en utilisant la methodologie SWAGGER].
+* **[https://github.com/lauremanku-hue/TP-inf232]** : [Ici, toujours dans le cardre scolaire, a permis de creer une application de collecte et d'analyse descriptive des donnees , en utilisant python pour le backend et html, CSS et un peu de javaScript].
+
+
+📫 Pour me contacter : [lauresontia659@gmail.com]
